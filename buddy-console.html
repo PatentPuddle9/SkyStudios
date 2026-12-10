@@ -36,16 +36,32 @@
       <div class="buddy-terminal-screen">
         <div class="buddy-terminal-intro">
           <p>SYSTEM HISTORY</p>
-          <span>NO RECORDS LOADED</span>
+          <span>ARCHIVE RECORDS AVAILABLE</span>
         </div>
 
         <section class="buddy-history" aria-label="System history" role="log">
-          <p class="buddy-history-empty">No history entries are currently available for this session.</p>
+          <p><time datetime="1987-10-12T06:00:00">10/12 06:00</time><b>SYSTEM</b> Central node activation initiated.</p>
+          <p><time datetime="1987-10-12T06:00:08">10/12 06:00</time><b class="buddy-ok">ONLINE</b> B.U.D.D.Y. core services operational.</p>
+          <p><time datetime="1987-10-12T06:02:14">10/12 06:02</time><b>SYSTEM</b> Facility operations network connection established.</p>
+          <p><time datetime="1987-10-12T06:03:01">10/12 06:03</time><b>SYSTEM</b> Access-control module loaded.</p>
+          <p><time datetime="1987-10-12T06:04:33">10/12 06:04</time><b class="buddy-ok">SYNC</b> Door controllers synchronized: 18 of 18.</p>
+          <p><time datetime="1987-10-12T06:06:10">10/12 06:06</time><b>ACCESS</b> Main lobby set to staff-badge authentication.</p>
+          <p><time datetime="1987-10-12T06:07:41">10/12 06:07</time><b>ACCESS</b> Administration offices: clearance level 2 required.</p>
+          <p><time datetime="1987-10-12T06:09:05">10/12 06:09</time><b>ACCESS</b> Maintenance corridor: clearance level 2 required.</p>
+          <p><time datetime="1987-10-12T06:10:22">10/12 06:10</time><b>ACCESS</b> Research Division: clearance level 4 required.</p>
+          <p><time datetime="1987-10-12T06:10:31">10/12 06:10</time><b class="buddy-log-warn">DENIED</b> Research Division credential check failed. Insufficient clearance.</p>
+          <p><time datetime="1987-10-12T06:12:05">10/12 06:12</time><b>ACCESS</b> Restricted laboratory doors assigned to individual badge authentication.</p>
+          <p><time datetime="1987-10-12T06:13:48">10/12 06:13</time><b>ACCESS</b> Containment access requires supervisor authorization in addition to staff credentials.</p>
+          <p><time datetime="1987-10-12T06:15:02">10/12 06:15</time><b class="buddy-ok">AUTH</b> Initial staff credential directory imported.</p>
+          <p><time datetime="1987-10-13T21:16:02">10/13 21:16</time><b class="buddy-log-warn">DENIED</b> Research Division after-hours request rejected. Supervisor approval not present.</p>
+          <p><time datetime="1987-10-14T02:03:48">10/14 02:03</time><b class="buddy-ok">AUTH</b> Control room supervisor credentials accepted.</p>
+          <p><time datetime="1987-10-14T02:03:56">10/14 02:03</time><b>ACCESS</b> Control room session closed. Door returned to secured state.</p>
+          <p><time datetime="1987-10-18T23:47:12">10/18 23:47</time><b class="buddy-log-warn">DENIED</b> Restricted laboratory entry rejected. Credential status could not be verified.</p>
         </section>
 
         <div class="buddy-terminal-message">
           <p><span class="buddy-prompt">B.U.D.D.Y.:</span> Welcome to the central facility console.</p>
-          <p><span class="buddy-prompt">B.U.D.D.Y.:</span> There are no history records available to display.</p>
+          <p><span class="buddy-prompt">B.U.D.D.Y.:</span> Archived facility and access-control events are displayed above.</p>
           <p class="buddy-log-warn"><span class="buddy-prompt">B.U.D.D.Y.:</span> Command access is unavailable because this session is not registered.</p>
         </div>
 
@@ -55,7 +71,7 @@
             <input id="buddy-command" type="text" disabled placeholder="Registered user authentication required" aria-label="Command input unavailable to unregistered users">
             <span class="buddy-lock-status">UNREGISTERED</span>
           </div>
-          <p>Commands are available to registered users only. This session has no history records available.</p>
+          <p>Commands are available to registered users only. History access is read-only for this session.</p>
         </div>
       </div>
 
