@@ -12,6 +12,21 @@
     window.setInterval(updateClock, 1000);
   }
 
+  // Image placeholders remain visible until each image has actually loaded.
+  document.querySelectorAll(".service-image img").forEach((img) => {
+    const frame = img.closest(".service-image");
+    const markLoaded = () => frame.classList.add("is-loaded");
+    const markFailed = () => {
+      frame.classList.add("is-error");
+      frame.classList.remove("is-loading");
+    };
+    if (img.complete && img.naturalWidth > 0) markLoaded();
+    else {
+      img.addEventListener("load", markLoaded, { once: true });
+      img.addEventListener("error", markFailed, { once: true });
+    }
+  });
+
   // The research label occasionally fails to render correctly in the public directory.
   const label = document.querySelector(".scrambled");
   if (label && Math.random() < 0.035) {
