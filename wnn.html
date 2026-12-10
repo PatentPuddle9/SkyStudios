@@ -4,94 +4,193 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f7f4">
-  <meta name="description" content="WNN reports on a SWAT operation at a private SkyServices facility and the arrest of its director.">
-  <title>SWAT operation ends director's control of private facility | WNN</title>
+  <meta name="description" content="WNN special report: a SWAT operation at a SkyServices facility, the director's arrest and the questions facing employees.">
+  <title>SWAT operation ends director's control of SkyServices facility | WNN</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css?v=20261210-site-refresh">
   <script src="theme.js?v=20261210-theme-fix"></script>
   <style>
-    .wnn-page{--wnn-red:#b52b32;--wnn-ink:#20211f;--wnn-muted:#6c706d;--wnn-line:#d9dad6;background:var(--page);color:var(--ink)}
-    .wnn-masthead{width:min(1120px,calc(100% - 48px));margin:auto}
-    .wnn-brand-row{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0 17px;border-bottom:4px solid var(--wnn-ink)}
-    .wnn-brand{font:900 clamp(42px,7vw,68px)/.9 Arial,Helvetica,sans-serif;letter-spacing:-.085em;color:var(--wnn-red)}
-    .wnn-brand small{display:block;margin-top:8px;font:700 10px Arial,sans-serif;letter-spacing:.19em;color:var(--wnn-ink)}
-    .wnn-edition{text-align:right;font:10px/1.8 var(--mono);letter-spacing:.08em;color:var(--wnn-muted)}
-    .wnn-nav{display:flex;gap:24px;align-items:center;min-height:42px;border-bottom:1px solid var(--wnn-line);font:700 11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--body)}
-    .wnn-nav span:first-child{color:var(--wnn-red)}
-    .wnn-main{width:min(990px,calc(100% - 48px));margin:34px auto 76px}
-    .wnn-breadcrumb{font:10px var(--mono);letter-spacing:.08em;color:var(--wnn-muted);margin:0 0 20px}
-    .wnn-kicker{font:700 11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--wnn-red);margin:0 0 12px}
-    .wnn-main h1{max-width:850px;font:700 clamp(37px,6vw,64px)/1.04 Georgia,serif;letter-spacing:-1.9px;margin:0 0 17px;color:var(--ink)}
-    .wnn-deck{max-width:800px;font:19px/1.55 Georgia,serif;color:var(--body);margin:0 0 22px}
-    .wnn-byline{display:flex;flex-wrap:wrap;gap:9px 22px;padding:14px 0;border-top:1px solid var(--wnn-line);border-bottom:1px solid var(--wnn-line);font:11px Arial,sans-serif;color:var(--wnn-muted)}
+    .wnn-page{--wnn-red:#bd252d;--wnn-red-dark:#941b22;--wnn-black:#171a19;--wnn-gray:#69716d;--wnn-rule:#d9ddd8;--wnn-paper:#fff;--wnn-tint:#f0f2ef;background:var(--page);color:var(--ink)}
+    :root[data-theme="dark"] .wnn-page{--wnn-black:#e8ece7;--wnn-gray:#a3ada5;--wnn-rule:#354039;--wnn-paper:#171d19;--wnn-tint:#202923}
+    @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .wnn-page{--wnn-black:#e8ece7;--wnn-gray:#a3ada5;--wnn-rule:#354039;--wnn-paper:#171d19;--wnn-tint:#202923}}
+    .wnn-page a{color:inherit}
+    .wnn-shell{width:min(1180px,calc(100% - 56px));margin:0 auto}
+    .wnn-topline{min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid var(--wnn-rule);font:10px var(--mono);letter-spacing:.055em;color:var(--wnn-gray)}
+    .wnn-topline-left,.wnn-topline-right{display:flex;align-items:center;gap:16px}
+    .wnn-live-dot{width:7px;height:7px;border-radius:50%;background:var(--wnn-red);display:inline-block;box-shadow:0 0 0 3px color-mix(in srgb,var(--wnn-red) 13%,transparent);margin-right:5px}
+    .wnn-brand-row{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:23px 0 18px;border-bottom:4px solid var(--wnn-black)}
+    .wnn-brand{display:block;color:var(--wnn-red);font:900 clamp(47px,7vw,75px)/.76 Arial,Helvetica,sans-serif;letter-spacing:-.105em}
+    .wnn-brand small{display:block;margin:12px 0 0 3px;font:700 9px Arial,sans-serif;letter-spacing:.24em;color:var(--wnn-black)}
+    .wnn-brand-meta{text-align:right;display:flex;flex-direction:column;gap:5px}
+    .wnn-brand-meta strong{font:700 11px Arial,sans-serif;letter-spacing:.13em;color:var(--wnn-black)}
+    .wnn-brand-meta span{font:9px var(--mono);letter-spacing:.07em;color:var(--wnn-gray)}
+    .wnn-nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:46px;border-bottom:1px solid var(--wnn-rule);font:700 10px Arial,sans-serif;text-transform:uppercase;letter-spacing:.09em;color:var(--body)}
+    .wnn-nav-links{display:flex;gap:25px;align-items:center}
+    .wnn-nav a{text-decoration:none;transition:color .16s ease}
+    .wnn-nav a:hover,.wnn-nav a[aria-current="page"]{color:var(--wnn-red)}
+    .wnn-nav-tag{font:9px var(--mono);letter-spacing:.07em;color:var(--wnn-gray)}
+    .wnn-breaking{background:var(--wnn-red);color:#fff;display:flex;align-items:stretch;min-height:37px;margin-top:17px}
+    .wnn-breaking strong{display:flex;align-items:center;padding:0 15px;background:var(--wnn-red-dark);font:800 9px Arial,sans-serif;letter-spacing:.12em;white-space:nowrap}
+    .wnn-breaking span{align-self:center;padding:7px 14px;font:11px Arial,sans-serif;letter-spacing:.01em}
+    .wnn-main{width:min(1060px,calc(100% - 56px));margin:30px auto 78px}
+    .wnn-section-label{display:flex;align-items:center;gap:9px;margin:0 0 14px;font:700 10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--wnn-red)}
+    .wnn-section-label:before{content:"";width:23px;height:2px;background:var(--wnn-red)}
+    .wnn-headline{max-width:930px;font:700 clamp(39px,6.1vw,70px)/.99 Georgia,"Times New Roman",serif;letter-spacing:-2.15px;margin:0 0 19px;color:var(--ink)}
+    .wnn-deck{max-width:850px;font:19px/1.55 Georgia,"Times New Roman",serif;color:var(--body);margin:0 0 23px}
+    .wnn-byline{display:flex;align-items:center;flex-wrap:wrap;gap:9px 23px;padding:14px 0;border-top:1px solid var(--wnn-rule);border-bottom:1px solid var(--wnn-rule);font:10px Arial,sans-serif;color:var(--wnn-gray)}
     .wnn-byline strong{color:var(--ink)}
-    .wnn-hero{height:clamp(210px,38vw,390px);margin:25px 0 8px;position:relative;overflow:hidden;background:linear-gradient(135deg,#343a3a,#70746e 48%,#252a29);border:1px solid var(--wnn-line)}
-    .wnn-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.8%,rgba(255,255,255,.08) 50%,transparent 50.2%),linear-gradient(0deg,rgba(0,0,0,.52),transparent 68%)}
-    .wnn-hero:after{content:"FILE IMAGE • FACILITY EXTERIOR NOT SHOWN";position:absolute;left:17px;bottom:15px;color:#f3f3ef;font:10px var(--mono);letter-spacing:.08em}
-    .wnn-hero-caption{font:10px Arial,sans-serif;color:var(--wnn-muted);margin:0 0 27px}
-    .wnn-story-grid{display:grid;grid-template-columns:minmax(0,680px) 230px;gap:52px;align-items:start}
-    .wnn-article{font:17px/1.85 Georgia,serif;color:var(--body)}
+    .wnn-byline .wnn-author-mark{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--wnn-red);color:#fff;font:800 9px Arial,sans-serif;margin-right:7px;vertical-align:middle}
+    .wnn-byline .wnn-updated{margin-left:auto;font:9px var(--mono);letter-spacing:.05em}
+    .wnn-hero{height:clamp(255px,38vw,440px);margin:22px 0 8px;position:relative;overflow:hidden;background:#29312f;border:1px solid #4b5550;isolation:isolate}
+    .wnn-scene-sky{position:absolute;inset:0;background:linear-gradient(180deg,#697775 0%,#303b39 66%,#1d2523 100%)}
+    .wnn-scene-glow{position:absolute;width:44%;height:64%;left:4%;bottom:-24%;background:radial-gradient(ellipse,rgba(190,35,45,.54),transparent 68%);filter:blur(12px)}
+    .wnn-scene-glow.right{left:auto;right:1%;background:radial-gradient(ellipse,rgba(56,116,151,.48),transparent 68%)}
+    .wnn-building{position:absolute;left:17%;right:15%;bottom:0;height:73%;background:linear-gradient(90deg,#171e1d,#343c38 52%,#1c2422);clip-path:polygon(5% 13%,95% 13%,100% 100%,0 100%)}
+    .wnn-building:before{content:"";position:absolute;inset:14% 8% 0;background:repeating-linear-gradient(90deg,transparent 0 11%,rgba(210,218,207,.21) 11.3% 11.8%,transparent 12.1% 23%),repeating-linear-gradient(0deg,transparent 0 18%,rgba(210,218,207,.18) 18.4% 19%,transparent 19.4% 37%)}
+    .wnn-building:after{content:"SKYSERVICES";position:absolute;top:3%;left:0;right:0;text-align:center;color:rgba(237,239,227,.38);font:700 clamp(12px,2.1vw,22px) Arial,sans-serif;letter-spacing:.24em}
+    .wnn-foreground{position:absolute;inset:auto 0 0;height:23%;background:linear-gradient(0deg,rgba(8,11,10,.78),transparent)}
+    .wnn-scene-bar{position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,#9e2028 0 34%,#e0d5be 34% 66%,#315f79 66%);opacity:.9}
+    .wnn-hero-label{position:absolute;left:20px;top:18px;padding:7px 9px;background:rgba(12,16,15,.72);color:#fff;font:9px var(--mono);letter-spacing:.1em}
+    .wnn-hero-caption{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font:9px Arial,sans-serif;color:var(--wnn-gray);margin:0 0 29px}
+    .wnn-content-grid{display:grid;grid-template-columns:minmax(0,700px) minmax(230px,280px);gap:54px;align-items:start}
+    .wnn-article{font:17px/1.83 Georgia,"Times New Roman",serif;color:var(--body);min-width:0}
     .wnn-article p{margin:0 0 22px}
-    .wnn-article p:first-child:first-letter{float:left;font:700 54px/.8 Georgia,serif;padding:8px 9px 0 0;color:var(--wnn-red)}
-    .wnn-article h2{font:700 24px/1.2 Georgia,serif;color:var(--ink);margin:35px 0 12px}
-    .wnn-article blockquote{margin:30px 0;padding:5px 0 5px 20px;border-left:3px solid var(--wnn-red);font:italic 20px/1.5 Georgia,serif;color:var(--ink)}
-    .wnn-sidebar{border-top:3px solid var(--wnn-ink);padding-top:13px}
-    .wnn-sidebar h2{font:700 12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;margin:0 0 13px;color:var(--ink)}
-    .wnn-sidebar p{font:12px/1.7 Arial,sans-serif;color:var(--wnn-muted);margin:0 0 15px}
-    .wnn-alert{padding:14px;border:1px solid var(--wnn-line);background:var(--surface-raised);margin-top:22px}
-    .wnn-alert b{display:block;font:700 10px var(--mono);letter-spacing:.08em;color:var(--wnn-red);margin-bottom:7px}
-    .wnn-alert p{font:11px/1.65 Arial,sans-serif;color:var(--body);margin:0}
-    .wnn-footer{width:min(1120px,calc(100% - 48px));margin:auto;border-top:4px solid var(--wnn-ink);padding:18px 0 30px;font:10px var(--mono);letter-spacing:.06em;color:var(--wnn-muted);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-    @media(max-width:760px){.wnn-masthead,.wnn-main,.wnn-footer{width:calc(100% - 36px)}.wnn-story-grid{grid-template-columns:1fr;gap:25px}.wnn-sidebar{max-width:none}.wnn-nav{gap:15px;overflow:hidden;white-space:nowrap;font-size:9px}.wnn-deck{font-size:17px}.wnn-article{font-size:16px}.wnn-brand-row{align-items:flex-end}}
+    .wnn-article .wnn-lead:first-letter{float:left;font:700 60px/.78 Georgia,serif;padding:8px 10px 0 0;color:var(--wnn-red)}
+    .wnn-article h2{font:700 27px/1.17 Georgia,serif;letter-spacing:-.45px;color:var(--ink);margin:39px 0 13px;padding-top:17px;border-top:1px solid var(--wnn-rule)}
+    .wnn-article blockquote{margin:30px 0;padding:4px 0 4px 21px;border-left:3px solid var(--wnn-red);font:italic 21px/1.48 Georgia,serif;color:var(--ink)}
+    .wnn-factbox{margin:30px 0;padding:19px 21px;background:var(--wnn-tint);border-top:3px solid var(--wnn-red)}
+    .wnn-factbox h3{margin:0 0 12px;font:800 10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--ink)}
+    .wnn-factbox ul{margin:0;padding-left:18px}
+    .wnn-factbox li{padding:4px 0;font:12px/1.65 Arial,sans-serif;color:var(--body)}
+    .wnn-sidebar{position:sticky;top:20px}
+    .wnn-side-card{padding:17px 17px 15px;background:var(--wnn-paper);border:1px solid var(--wnn-rule);margin:0 0 17px}
+    .wnn-side-card h2{margin:0 0 14px;padding-bottom:11px;border-bottom:2px solid var(--wnn-black);font:800 11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+    .wnn-key-row{padding:0 0 13px;margin:0 0 12px;border-bottom:1px solid var(--wnn-rule)}
+    .wnn-key-row:last-child{padding:0;margin:0;border:0}
+    .wnn-key-row b{display:block;margin-bottom:4px;font:700 10px Arial,sans-serif;color:var(--wnn-red)}
+    .wnn-key-row span{display:block;font:12px/1.55 Arial,sans-serif;color:var(--body)}
+    .wnn-side-card.wnn-next{background:var(--wnn-tint)}
+    .wnn-next p{font:12px/1.7 Arial,sans-serif;color:var(--body);margin:0}
+    .wnn-disclaimer{padding:12px 13px;border-left:3px solid var(--wnn-red);background:var(--wnn-tint);font:10px/1.65 Arial,sans-serif;color:var(--wnn-gray)}
+    .wnn-related{margin-top:54px;padding-top:20px;border-top:3px solid var(--wnn-black)}
+    .wnn-related h2{margin:0 0 15px;font:800 11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--ink)}
+    .wnn-related-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .wnn-related-item{padding:14px;border:1px solid var(--wnn-rule);background:var(--wnn-paper)}
+    .wnn-related-item span{font:9px var(--mono);letter-spacing:.07em;color:var(--wnn-red)}
+    .wnn-related-item b{display:block;margin-top:8px;font:700 16px/1.3 Georgia,serif;color:var(--ink)}
+    .wnn-related-item p{margin:7px 0 0;font:11px/1.6 Arial,sans-serif;color:var(--wnn-gray)}
+    .wnn-footer{border-top:4px solid var(--wnn-black);padding:18px 0 32px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font:9px var(--mono);letter-spacing:.07em;color:var(--wnn-gray)}
+    .wnn-footer strong{color:var(--wnn-red)}
+    @media(max-width:820px){.wnn-content-grid{grid-template-columns:minmax(0,1fr) 245px;gap:28px}.wnn-article{font-size:16px}}
+    @media(max-width:680px){
+      .wnn-shell,.wnn-main{width:calc(100% - 34px)}
+      .wnn-topline{font-size:8px}.wnn-topline-right{display:none}
+      .wnn-brand-row{padding:20px 0 15px;align-items:flex-end}.wnn-brand{font-size:58px}.wnn-brand small{font-size:8px}.wnn-brand-meta strong{font-size:9px}.wnn-brand-meta span{font-size:8px}
+      .wnn-nav{min-height:42px;overflow:auto;justify-content:flex-start}.wnn-nav-links{gap:19px;white-space:nowrap}.wnn-nav-tag{display:none}
+      .wnn-breaking{margin-top:12px;min-height:34px}.wnn-breaking strong{padding:0 10px;font-size:8px}.wnn-breaking span{font-size:10px;padding:6px 9px}
+      .wnn-main{margin-top:25px}.wnn-headline{font-size:clamp(37px,10vw,51px);letter-spacing:-1.4px}.wnn-deck{font-size:17px}
+      .wnn-byline{gap:9px 14px}.wnn-byline .wnn-updated{width:100%;margin-left:0}
+      .wnn-hero{height:245px}.wnn-building{left:7%;right:7%;height:67%}.wnn-hero-label{top:11px;left:11px}
+      .wnn-content-grid{grid-template-columns:1fr;gap:26px}.wnn-sidebar{position:static;display:grid;grid-template-columns:1fr 1fr;gap:12px}.wnn-side-card{margin:0}.wnn-disclaimer{grid-column:1/-1}
+      .wnn-article h2{font-size:24px}.wnn-related{margin-top:36px}
+      .wnn-footer{font-size:8px}
+    }
+    @media(max-width:420px){.wnn-brand-meta{max-width:115px}.wnn-brand-meta strong{line-height:1.4}.wnn-sidebar{grid-template-columns:1fr}.wnn-disclaimer{grid-column:auto}.wnn-related-row{grid-template-columns:1fr}.wnn-article{font-size:15px}}
+    @media(prefers-reduced-motion:reduce){.wnn-page *{scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
 <body class="wnn-page">
   <a class="skip-link" href="#main">Skip to story</a>
-  <header class="wnn-masthead">
-    <div class="wnn-brand-row">
-      <a href="wnn.html" aria-label="WNN home"><div class="wnn-brand">WNN<small>WORLD NEWS NETWORK</small></div></a>
-      <div class="wnn-edition">INDEPENDENT WORLD COVERAGE<br>BREAKING NEWS / SPECIAL REPORT</div>
+  <header class="wnn-shell">
+    <div class="wnn-topline">
+      <div class="wnn-topline-left"><span><i class="wnn-live-dot"></i> SPECIAL COVERAGE</span><span>WORLD DESK</span></div>
+      <div class="wnn-topline-right"><span>INDEPENDENT NEWS &amp; ANALYSIS</span><span>WNN NETWORK</span></div>
     </div>
-    <nav class="wnn-nav" aria-label="News sections"><span>Latest</span><span>World</span><span>Investigations</span><span>Business</span><span>Science</span></nav>
+    <div class="wnn-brand-row">
+      <a href="wnn.html" aria-label="WNN World News Network home"><span class="wnn-brand">WNN<small>WORLD NEWS NETWORK</small></span></a>
+      <div class="wnn-brand-meta"><strong>THE WORLD, IN CONTEXT.</strong><span>GLOBAL DESK&nbsp; / &nbsp;SPECIAL REPORT</span></div>
+    </div>
+    <nav class="wnn-nav" aria-label="News sections">
+      <div class="wnn-nav-links"><a href="#main" aria-current="page">Latest</a><a href="#world-report">World</a><a href="#investigation">Investigations</a><a href="#key-details">The facts</a></div>
+      <span class="wnn-nav-tag">WNN / NEWSROOM</span>
+    </nav>
+    <div class="wnn-breaking"><strong>BREAKING</strong><span>SkyServices director taken into custody after SWAT operation; employees questioned.</span></div>
   </header>
 
   <main class="wnn-main" id="main">
-    <p class="wnn-breadcrumb">WORLD / UNITED STATES / DEVELOPING STORY</p>
-    <p class="wnn-kicker">Special report · Facility security operation</p>
-    <h1>SWAT operation ends director’s control of private facility; employees questioned</h1>
-    <p class="wnn-deck">The facility’s director has been taken into custody following a major law-enforcement operation. Staff members are now being interviewed as investigators begin assessing what happened inside.</p>
-    <div class="wnn-byline"><span>By <strong>WNN News Desk</strong></span><span>Developing report</span><span>Coverage: SkyServices facility</span></div>
+    <p class="wnn-section-label">United States&nbsp; / &nbsp;Developing story</p>
+    <h1 class="wnn-headline">SWAT operation ends director’s control of SkyServices facility</h1>
+    <p class="wnn-deck">The company’s director, known to staff as “the Boss,” has been taken into custody. Employees are being questioned as investigators examine the facility and the systems used to control its workforce.</p>
 
-    <div class="wnn-hero" role="img" aria-label="Illustrative dark image representing a secured facility after a law-enforcement operation"></div>
-    <p class="wnn-hero-caption">Illustration. WNN has not independently verified the facility’s location or released operational imagery.</p>
+    <div class="wnn-byline">
+      <span><i class="wnn-author-mark">W</i>By <strong>WNN News Desk</strong></span>
+      <span>Special report</span>
+      <span>SkyServices facility</span>
+      <span class="wnn-updated">DEVELOPING&nbsp; / &nbsp;UPDATED AS INFORMATION EMERGES</span>
+    </div>
 
-    <div class="wnn-story-grid">
-      <article class="wnn-article">
-        <p>A SWAT operation at a private SkyServices facility has brought the director’s control of the site to an end, with the individual known to employees as “the Boss” taken into custody. The director is expected to be transferred to a high-security prison, according to information made available following the operation.</p>
-        <p>In the aftermath, officers remain at the surface level of the facility while employees are brought forward for questioning. Staff have been instructed to cooperate with investigators and answer questions as accurately as they can. Some employees may not have been aware that the operation was taking place.</p>
+    <figure style="margin:0">
+      <div class="wnn-hero" role="img" aria-label="Editorial illustration of a secured corporate facility at night, with emergency lights reflected across the foreground">
+        <div class="wnn-scene-sky"></div><div class="wnn-scene-glow"></div><div class="wnn-scene-glow right"></div><div class="wnn-building"></div><div class="wnn-foreground"></div><div class="wnn-hero-label">WNN VISUAL DESK&nbsp; / &nbsp;ILLUSTRATION</div><div class="wnn-scene-bar"></div>
+      </div>
+      <figcaption class="wnn-hero-caption"><span>An editorial illustration of a secured facility following the operation.</span><span>VISUAL: WNN GRAPHICS DESK</span></figcaption>
+    </figure>
 
-        <h2>Questions surrounding employee implants</h2>
-        <p>The operation has also raised urgent questions about the neural implants carried by facility employees. The devices were fitted with an explosive capability that could be used to enforce obedience to the Boss, creating a system of coercion inside the organization.</p>
-        <p>That capability has reportedly been disabled following the operation. The status of the implants themselves, and what further steps may be required to ensure employee safety, has not been independently confirmed by WNN.</p>
-        <blockquote>For employees, the immediate priority is cooperation with investigators and confirmation that the devices can no longer be used to threaten them.</blockquote>
+    <div class="wnn-content-grid">
+      <article class="wnn-article" id="world-report">
+        <p class="wnn-lead">A SWAT operation has brought the director’s control of a private SkyServices facility to an abrupt end. The individual known within the company as “the Boss” has been arrested, ending a period in which the organization’s workforce was subject to systems of control that are now under scrutiny.</p>
+        <p>Following the operation, officers remained at the surface level of the facility while employees were brought forward to be questioned. Staff members are being asked to explain what they know about the company’s operations and the conditions under which they worked. The interviews are expected to help investigators establish how the facility functioned and who was responsible for its internal practices.</p>
 
-        <h2>Investigation now underway</h2>
-        <p>It remains unclear what prompted the operation, how long investigators had been preparing for it, or what charges the director may face. Authorities have not provided WNN with a detailed public account of the events inside the facility.</p>
-        <p>Employees are being asked to share what they know, distinguish firsthand knowledge from information they heard from others, and say plainly when they do not know or remember an answer. Investigators are expected to use those interviews to establish a clearer account of the facility’s operations.</p>
-        <p>WNN will update this report as independently verified information becomes available.</p>
+        <div class="wnn-factbox" id="key-details">
+          <h3>Key developments</h3>
+          <ul>
+            <li>The director, referred to by employees as “the Boss,” has been taken into custody.</li>
+            <li>Employees are being brought forward for questioning by officers.</li>
+            <li>The explosive capability associated with staff neural implants has reportedly been disabled.</li>
+            <li>The director is expected to be transferred to a high-security prison.</li>
+          </ul>
+        </div>
+
+        <h2>Employees face questions about the implant system</h2>
+        <p>One of the most serious issues emerging from the operation concerns the neural implants carried by employees. The devices included an explosive capability that could be used to force compliance with the director’s orders. The existence of that mechanism raises questions about the degree of control exercised over staff and whether employees were able to refuse instructions freely.</p>
+        <p>The explosive function has since been disabled. That is an important development for employees, although the condition of the implants themselves and any further steps required to protect staff have not been detailed publicly.</p>
+        <blockquote>The disabling of the explosive function removes an immediate means of coercion, but it does not answer every question about the system or its use.</blockquote>
+
+        <h2 id="investigation">A wider investigation begins</h2>
+        <p>Investigators now face the task of reconstructing the facility’s chain of command, determining how its internal systems were authorized and identifying which employees may have information relevant to the case. Staff are being asked to distinguish what they witnessed personally from what they were told by others.</p>
+        <p>The director is expected to be transferred to a high-security prison. Further details about the transfer, potential charges and the scope of the investigation have not yet been made available.</p>
+        <p>For employees, the immediate uncertainty is what happens next: whether they will be able to leave the facility freely, what support will be available to them and how the company will operate without the director’s control.</p>
+
+        <div class="wnn-related">
+          <h2>More on this developing story</h2>
+          <div class="wnn-related-row">
+            <div class="wnn-related-item"><span>BACKGROUND</span><b>Inside the questions surrounding SkyServices</b><p>Investigators are expected to examine the facility’s internal practices and employee monitoring systems.</p></div>
+            <div class="wnn-related-item"><span>WHAT HAPPENS NEXT</span><b>Employees await answers after the operation</b><p>The next phase will focus on interviews, employee safety and the future of the facility.</p></div>
+          </div>
+        </div>
       </article>
 
       <aside class="wnn-sidebar">
-        <h2>What we know</h2>
-        <p><strong>Director:</strong> Taken into custody following the operation.</p>
-        <p><strong>Employees:</strong> Being brought forward for questioning by officers at the surface.</p>
-        <p><strong>Neural implants:</strong> Explosive capability reportedly disabled after the operation.</p>
-        <p><strong>Next steps:</strong> Further investigation and an anticipated transfer of the director to a high-security prison.</p>
-        <div class="wnn-alert"><b>DEVELOPING STORY</b><p>The precise location, operation timeline, agency involved and any formal charges have not been confirmed in the information available to WNN.</p></div>
+        <section class="wnn-side-card">
+          <h2>What we know</h2>
+          <div class="wnn-key-row"><b>THE DIRECTOR</b><span>Taken into custody following the SWAT operation.</span></div>
+          <div class="wnn-key-row"><b>THE EMPLOYEES</b><span>Being questioned by officers at the facility.</span></div>
+          <div class="wnn-key-row"><b>THE IMPLANTS</b><span>The explosive capability has reportedly been disabled.</span></div>
+          <div class="wnn-key-row"><b>WHAT’S NEXT</b><span>A high-security prison transfer is expected for the director.</span></div>
+        </section>
+        <section class="wnn-side-card wnn-next">
+          <h2>What remains unclear</h2>
+          <p>Details of the investigation, any formal charges, the long-term status of the facility and what support will be offered to employees have not yet been confirmed.</p>
+        </section>
+        <div class="wnn-disclaimer">WNN will continue updating this report as further details about the operation and its aftermath become available.</div>
       </aside>
     </div>
   </main>
 
-  <footer class="wnn-footer"><span>© 2026 WORLD NEWS NETWORK · WNN</span><span>INDEPENDENT REPORTING · DEVELOPING</span></footer>
+  <footer class="wnn-shell wnn-footer">
+    <span><strong>WNN</strong> &nbsp; WORLD NEWS NETWORK</span>
+    <span>INDEPENDENT REPORTING&nbsp; / &nbsp;SPECIAL COVERAGE</span>
+    <span>© 2026 WNN</span>
+  </footer>
 </body>
 </html>
