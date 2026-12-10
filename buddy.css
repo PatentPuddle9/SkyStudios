@@ -119,10 +119,10 @@
   white-space:nowrap;
 }
 .buddy-log-text{min-width:0}
-.buddy-log-text.log-sys{color:color-mix(in srgb,#71869b 82%,var(--ink))}
-.buddy-log-text.log-deny{color:var(--danger)}
-.buddy-log-text.log-auth{color:color-mix(in srgb,#a17ab8 88%,var(--ink))}
-.buddy-log-text.log-ok{color:var(--accent)}
+.buddy-log-text.log-sys{color:#2878c7}
+.buddy-log-text.log-deny{color:#df3434}
+.buddy-log-text.log-auth{color:#a044d6}
+.buddy-log-text.log-ok{color:#278b43}
 .buddy-terminal-message{
   padding:13px 0 15px;
   border-bottom:1px solid var(--line);
