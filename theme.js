@@ -56,6 +56,6 @@
     }
   };
 
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init, { once:true });
+  paint(); // Apply a saved choice before styles are painted to avoid a theme flash.\n  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init, { once:true });
   else init();
 })();
