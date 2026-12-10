@@ -102,7 +102,7 @@
 }
 .buddy-log-line{
   display:grid;
-  grid-template-columns:145px 42px minmax(0,1fr);
+  grid-template-columns:145px 132px minmax(0,1fr);
   align-items:baseline;
   gap:10px;
   margin:0;
@@ -114,15 +114,14 @@
   white-space:nowrap;
 }
 .buddy-log-level{
-  color:var(--muted);
-  font-size:10px;
-  letter-spacing:.02em;
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:.035em;
+  white-space:nowrap;
 }
 .buddy-log-text{min-width:0;color:var(--body)}
-.log-ok{color:var(--accent)}
-.log-auth{color:var(--accent)}
-.log-deny{color:var(--danger)}
-.log-system{color:var(--muted)}
+.log-shaw{color:color-mix(in srgb,var(--accent) 82%,var(--ink))}
+.log-cross{color:color-mix(in srgb,#a17ab8 82%,var(--ink))}
 .buddy-terminal-message{
   padding:13px 0 15px;
   border-bottom:1px solid var(--line);
@@ -190,12 +189,15 @@
 @media(max-width:560px){
   .buddy-terminal-intro{align-items:flex-start;flex-direction:column;gap:6px}
   .buddy-log-line{
-    grid-template-columns:112px 37px minmax(0,1fr);
-    gap:7px;
+    grid-template-columns:minmax(0,1fr) max-content;
+    gap:3px 10px;
+    padding:5px 0;
     font-size:10px;
     line-height:1.8;
   }
-  .buddy-log-level{font-size:9px}
+  .buddy-log-line time{grid-column:1;grid-row:1}
+  .buddy-log-line .buddy-log-level{grid-column:2;grid-row:1;font-size:9px}
+  .buddy-log-line .buddy-log-text{grid-column:1 / -1;grid-row:2}
   .buddy-terminal-message{font-size:10px}
   .buddy-command-line input{font-size:10px}
 }
