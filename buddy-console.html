@@ -8,7 +8,7 @@
   <title>B.U.D.D.Y. Console | SkyServices</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css?v=20261210-site-refresh">
-  <link rel="stylesheet" href="buddy.css?v=20261210-log-redesign">
+  <link rel="stylesheet" href="buddy.css?v=20261210-terminal-output">
   <script src="theme.js?v=20261210-theme-fix"></script>
 </head>
 <body class="report-page buddy-console-page">
@@ -34,69 +34,38 @@
       </header>
 
       <div class="buddy-terminal-screen">
-        <div class="buddy-history-heading">
-          <div>
-            <p class="buddy-section-label">ARCHIVED EVENT LOG</p>
-            <h2>Facility activity</h2>
-            <p class="buddy-history-description">Recorded system, personnel authentication, and restricted-area access events.</p>
-          </div>
-          <span class="buddy-record-count">17 RECORDS</span>
-        </div>
-
-        <div class="buddy-history-facts" aria-label="Archive information">
-          <div><span>ARCHIVE PERIOD</span><strong>12–18 OCT 1987</strong></div>
-          <div><span>LOG SOURCE</span><strong>CENTRAL NODE 01</strong></div>
-          <div><span>ACCESS MODE</span><strong>READ ONLY</strong></div>
+        <div class="buddy-terminal-intro">
+          <p>SYSTEM HISTORY</p>
+          <span>17 ENTRIES / ARCHIVED OUTPUT</span>
         </div>
 
         <section class="buddy-history" aria-label="System history" role="log">
-          <section class="buddy-history-day" aria-labelledby="buddy-day-12">
-            <header><h3 id="buddy-day-12">12 October 1987</h3><span>INITIALIZATION</span></header>
-            <ol>
-              <li><time datetime="1987-10-12T06:00:00">06:00:00</time><span class="buddy-event-type type-system">SYSTEM</span><p>Central node activation initiated.</p></li>
-              <li><time datetime="1987-10-12T06:00:08">06:00:08</time><span class="buddy-event-type type-online">ONLINE</span><p>B.U.D.D.Y. core services operational.</p></li>
-              <li><time datetime="1987-10-12T06:02:14">06:02:14</time><span class="buddy-event-type type-system">SYSTEM</span><p>Facility operations network connection established.</p></li>
-              <li><time datetime="1987-10-12T06:03:01">06:03:01</time><span class="buddy-event-type type-system">SYSTEM</span><p>Access-control module loaded.</p></li>
-              <li><time datetime="1987-10-12T06:04:33">06:04:33</time><span class="buddy-event-type type-online">SYNC</span><p>Door controllers synchronized: 18 of 18.</p></li>
-              <li><time datetime="1987-10-12T06:06:10">06:06:10</time><span class="buddy-event-type type-access">ACCESS</span><p>Main lobby set to staff-badge authentication.</p></li>
-              <li><time datetime="1987-10-12T06:07:41">06:07:41</time><span class="buddy-event-type type-access">ACCESS</span><p>Administration offices: clearance level 2 required.</p></li>
-              <li><time datetime="1987-10-12T06:09:05">06:09:05</time><span class="buddy-event-type type-access">ACCESS</span><p>Maintenance corridor: clearance level 2 required.</p></li>
-              <li><time datetime="1987-10-12T06:10:22">06:10:22</time><span class="buddy-event-type type-access">ACCESS</span><p>Research Division: clearance level 4 required.</p></li>
-              <li class="event-denied"><time datetime="1987-10-12T06:10:31">06:10:31</time><span class="buddy-event-type type-denied">DENIED</span><p>Research Division credential check failed. Insufficient clearance.</p></li>
-              <li><time datetime="1987-10-12T06:12:05">06:12:05</time><span class="buddy-event-type type-access">ACCESS</span><p>Restricted laboratory doors assigned to individual badge authentication.</p></li>
-              <li><time datetime="1987-10-12T06:13:48">06:13:48</time><span class="buddy-event-type type-access">ACCESS</span><p>Containment access requires supervisor authorization in addition to staff credentials.</p></li>
-              <li><time datetime="1987-10-12T06:15:02">06:15:02</time><span class="buddy-event-type type-auth">AUTH</span><p>Initial staff credential directory imported.</p></li>
-            </ol>
-          </section>
-
-          <section class="buddy-history-day" aria-labelledby="buddy-day-13">
-            <header><h3 id="buddy-day-13">13 October 1987</h3><span>AFTER-HOURS ACTIVITY</span></header>
-            <ol>
-              <li class="event-denied"><time datetime="1987-10-13T21:16:02">21:16:02</time><span class="buddy-event-type type-denied">DENIED</span><p>Research Division after-hours request rejected. Supervisor approval not present.</p></li>
-            </ol>
-          </section>
-
-          <section class="buddy-history-day" aria-labelledby="buddy-day-14">
-            <header><h3 id="buddy-day-14">14 October 1987</h3><span>SUPERVISOR SESSION</span></header>
-            <ol>
-              <li><time datetime="1987-10-14T02:03:48">02:03:48</time><span class="buddy-event-type type-auth">AUTH</span><p>Control room supervisor credentials accepted.</p></li>
-              <li><time datetime="1987-10-14T02:03:56">02:03:56</time><span class="buddy-event-type type-access">ACCESS</span><p>Control room session closed. Door returned to secured state.</p></li>
-            </ol>
-          </section>
-
-          <section class="buddy-history-day" aria-labelledby="buddy-day-18">
-            <header><h3 id="buddy-day-18">18 October 1987</h3><span>CREDENTIAL REVIEW</span></header>
-            <ol>
-              <li class="event-denied"><time datetime="1987-10-18T23:47:12">23:47:12</time><span class="buddy-event-type type-denied">DENIED</span><p>Restricted laboratory entry rejected. Credential status could not be verified.</p></li>
-            </ol>
-          </section>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:00:00">1987-10-12 06:00:00</time><span class="buddy-log-level log-system">SYS</span><span class="buddy-log-text">Central node activation initiated.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:00:08">1987-10-12 06:00:08</time><span class="buddy-log-level log-ok">OK</span><span class="buddy-log-text">B.U.D.D.Y. core services operational.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:02:14">1987-10-12 06:02:14</time><span class="buddy-log-level log-system">SYS</span><span class="buddy-log-text">Facility operations network connection established.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:03:01">1987-10-12 06:03:01</time><span class="buddy-log-level log-system">SYS</span><span class="buddy-log-text">Access-control module loaded.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:04:33">1987-10-12 06:04:33</time><span class="buddy-log-level log-ok">OK</span><span class="buddy-log-text">Door controllers synchronized: 18 of 18.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:06:10">1987-10-12 06:06:10</time><span class="buddy-log-level log-auth">AUTH</span><span class="buddy-log-text">Main lobby configured for staff-badge authentication.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:07:41">1987-10-12 06:07:41</time><span class="buddy-log-level log-auth">AUTH</span><span class="buddy-log-text">Administration offices: clearance level 2 required.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:09:05">1987-10-12 06:09:05</time><span class="buddy-log-level log-auth">AUTH</span><span class="buddy-log-text">Maintenance corridor: clearance level 2 required.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:10:22">1987-10-12 06:10:22</time><span class="buddy-log-level log-auth">AUTH</span><span class="buddy-log-text">Research Division: clearance level 4 required.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:10:31">1987-10-12 06:10:31</time><span class="buddy-log-level log-deny">DENY</span><span class="buddy-log-text">Research Division credential check failed — insufficient clearance.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:12:05">1987-10-12 06:12:05</time><span class="buddy-log-level log-auth">AUTH</span><span class="buddy-log-text">Restricted laboratory doors assigned to individual badge authentication.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:13:48">1987-10-12 06:13:48</time><span class="buddy-log-level log-auth">AUTH</span><span class="buddy-log-text">Containment access requires supervisor authorization.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-12T06:15:02">1987-10-12 06:15:02</time><span class="buddy-log-level log-ok">OK</span><span class="buddy-log-text">Initial staff credential directory imported.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-13T21:16:02">1987-10-13 21:16:02</time><span class="buddy-log-level log-deny">DENY</span><span class="buddy-log-text">Research Division after-hours request rejected — supervisor approval not present.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-14T02:03:48">1987-10-14 02:03:48</time><span class="buddy-log-level log-auth">AUTH</span><span class="buddy-log-text">Control room supervisor credentials accepted.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-14T02:03:56">1987-10-14 02:03:56</time><span class="buddy-log-level log-system">SYS</span><span class="buddy-log-text">Control room session closed. Door returned to secured state.</span></p>
+          <p class="buddy-log-line"><time datetime="1987-10-18T23:47:12">1987-10-18 23:47:12</time><span class="buddy-log-level log-deny">DENY</span><span class="buddy-log-text">Restricted laboratory entry rejected — credential status could not be verified.</span></p>
         </section>
 
+        <div class="buddy-terminal-message">
+          <p><span class="buddy-prompt">B.U.D.D.Y. &gt;</span> 17 archived records displayed.</p>
+          <p><span class="buddy-prompt">B.U.D.D.Y. &gt;</span> Command execution requires registered authentication.</p>
+        </div>
+
         <div class="buddy-command-lock">
-          <div class="buddy-command-lock-copy">
-            <label for="buddy-command">COMMAND ACCESS</label>
-            <p>Command execution is unavailable for this session.</p>
-          </div>
+          <label for="buddy-command">COMMAND INPUT</label>
           <div class="buddy-command-line">
             <input id="buddy-command" type="text" disabled placeholder="Registered user authentication required" aria-label="Command input unavailable to unregistered users">
             <span class="buddy-lock-status">UNREGISTERED</span>
