@@ -3,125 +3,97 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172d46">
-  <meta name="description" content="SkyServices is a global entertainment and hospitality company creating unforgettable experiences.">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="SkyServices — entertainment, hospitality, and experiences.">
   <title>SkyServices</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="SkyServices home">
-        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span class="brand-name">SkyServices</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
-      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#what-we-provide">What we provide</a>
-        <a class="nav-cta" href="#what-we-provide">Explore <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="SkyServices home">SkyServices<span>®</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#what-we-provide">What we provide</a>
+      <a href="subjects.html">Research division</a>
+      <span class="header-status"><i></i> ALL SYSTEMS NORMAL</span>
+    </nav>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-image" role="img" aria-label="Aerial view of a tropical resort"></div>
-      <div class="hero-shade"></div>
-      <div class="container hero-content">
-        <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> Entertainment · Hospitality · Experiences</p>
-        <h1 id="hero-title">SkyServices<span>.</span></h1>
-        <p class="hero-copy">We are a global entertainment and hospitality company dedicated to designing, developing, and operating world-class experiences. From thrilling destination theme parks to luxury oceanic cruises, we create unforgettable memories for guests of all ages.</p>
-        <a class="button button-primary" href="#what-we-provide">What we provide <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="hero-index" aria-hidden="true"><span>01</span><i></i><span>04</span></div>
+    <section class="intro">
+      <p class="overline">A SKY SERVICES GROUP COMPANY <span>— EST. 1987</span></p>
+      <h1>Welcome to SkyServices.</h1>
+      <p class="lead">We are a global entertainment and hospitality company dedicated to designing, developing, and operating world-class experiences. From thrilling destination theme parks to luxury oceanic cruises, we create unforgettable memories for guests of all ages.</p>
+      <p class="small-note">Our guests are our priority. Your safety is our responsibility.</p>
     </section>
 
-    <section class="intro-section" id="about">
-      <div class="container intro-grid">
-        <div class="section-kicker"><span class="kicker-number">01</span><span class="kicker-label">About SkyServices</span></div>
-        <div class="intro-copy">
-          <p class="eyebrow">A world of possibilities</p>
-          <h2>Experiences that<br><em>bring us together.</em></h2>
-          <p>We are a global entertainment and hospitality company dedicated to designing, developing, and operating world-class experiences. From thrilling destination theme parks to luxury oceanic cruises, we create unforgettable memories for guests of all ages.</p>
-        </div>
-        <div class="intro-decoration" aria-hidden="true"><span>SKY</span><span>SERVICES</span><i></i></div>
+    <section class="services" id="what-we-provide">
+      <div class="section-heading">
+        <h2>What we provide:</h2>
+        <span class="section-count">04 DIVISIONS</span>
       </div>
+
+      <a class="service-row" href="#amusement-parks" id="amusement-parks">
+        <div class="service-image image-park" role="img" aria-label="Amusement park"></div>
+        <div class="service-copy">
+          <span class="service-index">01 / LEISURE</span>
+          <h3>Amusement parks</h3>
+          <p>We help design and build amazing amusement parks all around the world. Our goal is to make sure both kids and adults have an unforgettable stay and a fantastic time, no matter where they are!</p>
+        </div>
+        <span class="service-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="service-row" href="#cruise-rides" id="cruise-rides">
+        <div class="service-image image-cruise" role="img" aria-label="Cruise ship at sea"></div>
+        <div class="service-copy">
+          <span class="service-index">02 / TRAVEL</span>
+          <h3>Cruise rides</h3>
+          <p>We offer incredible cruise vacations for everyone! Whether you are looking for a relaxing adult-only getaway or a fun-filled family trip, we have the perfect voyage to fit your budget.</p>
+        </div>
+        <span class="service-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="service-row anomalous-row" href="subjects.html">
+        <div class="service-image image-research" role="img" aria-label="Research facility corridor"></div>
+        <div class="service-copy">
+          <span class="service-index">03 / RESEARCH</span>
+          <h3><span class="scrambled" data-text="Research &amp; Development">Research &amp; Development</span></h3>
+          <p>ERROR: This division is not currently accepting visitors. Please contact your department supervisor for further information.</p>
+          <span class="micro-warning">ACCESS STATUS: <b>REVIEW REQUIRED</b></span>
+        </div>
+        <span class="service-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="service-row" href="#resorts-hotels" id="resorts-hotels">
+        <div class="service-image image-resort" role="img" aria-label="Resort swimming pool"></div>
+        <div class="service-copy">
+          <span class="service-index">04 / ACCOMMODATION</span>
+          <h3>Resorts &amp; Hotels</h3>
+          <p>We provide beautiful, relaxing stays at top-rated resorts and hotels around the world! We believe a great vacation needs a comfortable place to rest, with features and prices that work perfectly for your family.</p>
+        </div>
+        <span class="service-arrow" aria-hidden="true">↗</span>
+      </a>
     </section>
 
-    <section class="experiences-section" id="what-we-provide">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <div class="section-kicker"><span class="kicker-number">02</span><span class="kicker-label">Discover our world</span></div>
-            <h2>What we <em>provide.</em></h2>
-          </div>
-          <p>Explore the experiences we create, from high-energy adventures to relaxing escapes.</p>
-        </div>
-
-        <div class="experience-grid">
-          <article class="experience-card" id="amusement-parks">
-            <a class="card-image" href="#amusement-parks" aria-label="Amusement parks">
-              <img src="https://images.pexels.com/photos/3973559/pexels-photo-3973559.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Roller coaster at an amusement park" loading="lazy">
-              <span class="card-number">01</span><span class="card-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="card-copy">
-              <p class="card-category">Adventure &amp; excitement</p>
-              <h3>Amusement parks</h3>
-              <p>We help design and build amazing amusement parks all around the world. Our goal is to make sure both kids and adults have an unforgettable stay and a fantastic time, no matter where they are!</p>
-            </div>
-          </article>
-
-          <article class="experience-card" id="cruise-rides">
-            <a class="card-image" href="#cruise-rides" aria-label="Cruise rides">
-              <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&amp;fit=crop&amp;w=1600" alt="Cruise ship sailing across the ocean" loading="lazy">
-              <span class="card-number">02</span><span class="card-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="card-copy">
-              <p class="card-category">Journeys at sea</p>
-              <h3>Cruise rides</h3>
-              <p>We offer incredible cruise vacations for everyone! Whether you are looking for a relaxing adult-only getaway or a fun-filled family trip, we have the perfect voyage to fit your budget.</p>
-            </div>
-          </article>
-
-          <article class="experience-card" id="resorts-hotels">
-            <a class="card-image" href="#resorts-hotels" aria-label="Resorts and hotels">
-              <img src="https://images.unsplash.com/photo-1741316041329-d309309bfd0a?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=1600" alt="Beautiful resort pool surrounded by tropical greenery" loading="lazy">
-              <span class="card-number">03</span><span class="card-arrow" aria-hidden="true">↗</span>
-            </a>
-            <div class="card-copy">
-              <p class="card-category">Rest &amp; relaxation</p>
-              <h3>Resorts &amp; Hotels</h3>
-              <p>We provide beautiful, relaxing stays at top-rated resorts and hotels around the world! We believe a great vacation needs a comfortable place to rest, with features and prices that work perfectly for your family.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="closing-section">
-      <div class="container closing-content">
-        <p class="eyebrow eyebrow-light">Your next experience starts here</p>
-        <h2>Find your kind<br>of <em>escape.</em></h2>
-        <a class="button button-light" href="#top">Back to top <span aria-hidden="true">↑</span></a>
-      </div>
-      <div class="closing-art" aria-hidden="true">S<span>.</span></div>
+    <section class="quiet-notice" aria-label="Guest information">
+      <span class="notice-mark">i</span>
+      <p>For your comfort, please remain in designated guest areas. <span>Staff will notify you if this changes.</span></p>
+      <span class="notice-code">NOTICE 00-1349</span>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-main">
-      <a class="brand brand-footer" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span class="brand-name">SkyServices</span></a>
-      <p>A global entertainment and hospitality company.</p>
-      <a class="footer-top" href="#top">Back to top ↑</a>
+    <div class="footer-top">
+      <a class="wordmark" href="./">SkyServices<span>®</span></a>
+      <span>Creating unforgettable memories for guests of all ages.</span>
     </div>
-    <div class="container footer-bottom"><span>© <span id="current-year">2026</span> SkyServices</span><span>Creating unforgettable memories for guests of all ages.</span></div>
+    <div class="footer-bottom">
+      <span>© <span id="current-year">2026</span> SkyServices Group. All rights reserved.</span>
+      <span class="footer-meta">PUBLIC INFORMATION NETWORK <i></i> <span id="site-clock">LOCAL TIME: --:--:--</span></span>
+    </div>
+    <p class="footer-whisper" aria-hidden="true">Thank you for visiting. You may leave whenever you like.</p>
   </footer>
 </body>
 </html>
