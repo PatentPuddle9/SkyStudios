@@ -3,103 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f4ef">
-  <meta name="description" content="B.U.D.D.Y. facility security console.">
-  <title>B.U.D.D.Y. Console | SkyServices</title>
+  <meta name="theme-color" content="#060b08">
+  <meta name="description" content="B.U.D.D.Y. central facility terminal — read-only system history.">
+  <title>B.U.D.D.Y. Terminal | SkyServices</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=20261210-site-refresh">
-  <link rel="stylesheet" href="buddy.css?v=20261210-buddy">
-  <script src="theme.js?v=20261210-theme-fix"></script>
-  <script src="script.js?v=20261210-site-refresh" defer></script>
-  <script src="buddy.js?v=20261210-buddy" defer></script>
+  <link rel="stylesheet" href="buddy.css?v=20261210-terminal">
 </head>
-<body class="report-page buddy-console-page">
-  <a class="skip-link" href="#main">Skip to console</a>
-  <header class="site-header report-header">
-    <a class="wordmark" href="./">SkyServices<span>®</span></a>
-    <nav aria-label="Main navigation">
-      <a href="buddy-introduction.html">System announcement</a>
-      <span class="header-status"><i></i> FACILITY OPERATIONS</span>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Color theme: system" title="Color theme: system"><span class="theme-glyph" aria-hidden="true">◐</span><span data-theme-label>System</span></button>
-    </nav>
-  </header>
-
-  <main id="main" class="buddy-console-main">
-    <a class="buddy-backlink" href="buddy-introduction.html">← RETURN TO ORIGINAL ANNOUNCEMENT</a>
-    <section class="buddy-console-shell" aria-label="B.U.D.D.Y. facility security console">
-      <div class="buddy-console-top">
-        <div class="buddy-brand">
-          <span class="buddy-mark" aria-hidden="true">B.</span>
-          <div><strong>B.U.D.D.Y.</strong><small>BUILDING UTILITY FOR DETECTION &amp; DEFENSE YIELD</small></div>
+<body class="buddy-console-page">
+  <main class="buddy-terminal-page">
+    <section class="buddy-terminal-window" aria-label="B.U.D.D.Y. read-only terminal">
+      <header class="buddy-terminal-titlebar">
+        <div class="buddy-titlebar-left">
+          <span class="buddy-window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>B.U.D.D.Y. / CENTRAL FACILITY NODE 01</span>
         </div>
-        <span class="buddy-live"><i></i> SYSTEM ONLINE</span>
-      </div>
+        <span class="buddy-session-state"><i></i> READ-ONLY SESSION</span>
+      </header>
 
-      <div class="buddy-console-body">
-        <div class="buddy-welcome">
-          <div>
-            <p class="report-label">CENTRAL FACILITY CONSOLE / BUILD 0.8.7</p>
-            <h1>Good day. I'm B.U.D.D.Y.</h1>
-            <p>Your building utility is operating normally. I'll keep track of facility conditions and make sure important events are brought to the right people's attention.</p>
-          </div>
-          <div class="buddy-stamp">CENTRAL<br>NODE 01</div>
+      <div class="buddy-terminal-screen">
+        <div class="buddy-terminal-intro">
+          <p>B.U.D.D.Y. SYSTEM CONSOLE <span>BUILD 0.8.7</span></p>
+          <p>BUILDING UTILITY FOR DETECTION &amp; DEFENSE YIELD</p>
+          <p>SKYSERVICES GROUP / FACILITY OPERATIONS</p>
         </div>
 
-        <div class="buddy-metrics" aria-label="System summary">
-          <div class="buddy-metric"><span>CORE SERVICE</span><strong>ONLINE</strong></div>
-          <div class="buddy-metric"><span>DETECTION NETWORK</span><strong>LINKED</strong></div>
-          <div class="buddy-metric"><span>DEFENSE RESPONSE</span><strong>STANDBY</strong></div>
-        </div>
+        <div class="buddy-terminal-rule">--------------------------------------------------------------------------</div>
 
-        <div class="buddy-grid">
-          <section class="buddy-panel">
-            <div class="buddy-panel-head"><h2>CONNECTED MODULES</h2><span>4 / 4 REPORTING</span></div>
-            <ul class="buddy-module-list">
-              <li><span>Building condition monitor</span><b>ONLINE</b></li>
-              <li><span>Access event registry</span><b>ONLINE</b></li>
-              <li><span>Security alert coordination</span><b>ONLINE</b></li>
-              <li><span>Response desk connection</span><b>STANDBY</b></li>
-            </ul>
-          </section>
-
-          <section class="buddy-panel">
-            <div class="buddy-panel-head"><h2>RECENT SYSTEM EVENTS</h2><span>LOCAL LOG</span></div>
-            <div class="buddy-log" aria-label="Recent system events">
-              <p><time>08:00:04</time> B.U.D.D.Y. core initialized.</p>
-              <p><time>08:00:07</time> Facility modules connected.</p>
-              <p><time>08:00:11</time> Central node synchronization complete.</p>
-              <p><time>08:01:02</time> Director authority confirmed.</p>
-              <p class="buddy-warning"><time>08:01:03</time> All instructions remain subject to director approval.</p>
-            </div>
-          </section>
-        </div>
-
-        <div class="buddy-assistant">
-          <strong> A MESSAGE FROM B.U.D.D.Y.</strong>
-          <p>I'm here to help keep the building safe and running smoothly. Please follow posted instructions and report anything unusual to your supervisor. Have a productive day!</p>
-        </div>
-
-        <section class="buddy-terminal" aria-label="B.U.D.D.Y. command console">
-          <div class="buddy-terminal-head">LOCAL QUERY TERMINAL / AUTHORIZED COMMANDS ONLY</div>
-          <div class="buddy-terminal-output" id="buddy-output" aria-live="polite">
-            <p><span class="buddy-prompt">BUDDY&gt;</span> Console ready. Type <strong>help</strong> to view available commands.</p>
-          </div>
-          <form class="buddy-terminal-form" id="buddy-form">
-            <input id="buddy-command" type="text" placeholder="Enter a command…" autocomplete="off" aria-label="Console command">
-            <button type="submit">EXECUTE</button>
-          </form>
+        <section class="buddy-history" aria-label="Visible B.U.D.D.Y. system history" role="log">
+          <p class="buddy-log-muted">RETAINED SYSTEM HISTORY / 12 OCTOBER 1987</p>
+          <p><time>08:00:04</time> <b>[ CORE ]</b> B.U.D.D.Y. core initialized.</p>
+          <p><time>08:00:07</time> <b>[ LINK ]</b> Facility modules connected <span class="buddy-ok">[04/04]</span></p>
+          <p><time>08:00:11</time> <b>[ SYNC ]</b> Central node synchronization complete.</p>
+          <p><time>08:01:02</time> <b>[ AUTH ]</b> Director authority confirmed.</p>
+          <p><time>08:01:03</time> <b>[ POLICY ]</b> Facility operating directives loaded.</p>
+          <p><time>08:01:06</time> <b>[ STAFF ]</b> Employee registry synchronized.</p>
+          <p><time>08:01:08</time> <b>[ ACCESS ]</b> Access event registry online.</p>
+          <p><time>08:01:12</time> <b>[ DETECT ]</b> Building condition monitor online.</p>
+          <p><time>08:01:16</time> <b>[ DEFENSE ]</b> Response coordination service standing by.</p>
+          <p><time>08:02:31</time> <b>[ CAMERA ]</b> Internal camera network linked.</p>
+          <p><time>08:03:44</time> <b>[ SECURITY ]</b> Perimeter monitoring enabled.</p>
+          <p><time>08:05:09</time> <b>[ REPORT ]</b> Automated incident reporting enabled.</p>
+          <p><time>08:06:52</time> <b>[ TEST ]</b> Routine system check completed <span class="buddy-ok">[PASS]</span></p>
+          <p><time>08:07:01</time> <b>[ NOTICE ]</b> All primary services reporting normally.</p>
+          <p><time>08:07:04</time> <b>[ AUTH ]</b> Console access policy applied.</p>
+          <p class="buddy-log-warn"><time>08:07:05</time> <b>[ AUTH ]</b> Unregistered sessions restricted to history view.</p>
+          <p><time>08:07:06</time> <b>[ AUTH ]</b> Command execution requires registered user credentials.</p>
+          <p><time>08:07:07</time> <b>[ CORE ]</b> B.U.D.D.Y. is ready to assist.</p>
         </section>
+
+        <div class="buddy-terminal-rule">--------------------------------------------------------------------------</div>
+
+        <div class="buddy-terminal-message">
+          <p><span class="buddy-prompt">BUDDY&gt;</span> Welcome to the central facility terminal.</p>
+          <p><span class="buddy-prompt">BUDDY&gt;</span> You are currently viewing retained system history.</p>
+          <p class="buddy-log-warn"><span class="buddy-prompt">BUDDY&gt;</span> Command access is unavailable for this session.</p>
+        </div>
+
+        <div class="buddy-command-lock">
+          <label for="buddy-command">COMMAND INPUT</label>
+          <div class="buddy-command-line">
+            <span class="buddy-prompt">BUDDY&gt;</span>
+            <input id="buddy-command" type="text" disabled placeholder="REGISTERED USER AUTHENTICATION REQUIRED" aria-label="Command input unavailable to unregistered users">
+            <span class="buddy-lock-status">LOCKED</span>
+          </div>
+          <p>UNREGISTERED USER / COMMAND EXECUTION NOT PERMITTED</p>
+        </div>
       </div>
 
-      <div class="buddy-console-bottom">
-        <span>SKYSERVICES FACILITY NETWORK</span>
-        <span>SESSION LOGGED / NODE 01</span>
-      </div>
+      <footer class="buddy-terminal-statusbar">
+        <span>NODE 01 / LOCAL CONSOLE</span>
+        <span>HISTORY ACCESS: GRANTED</span>
+        <span>COMMAND ACCESS: RESTRICTED</span>
+      </footer>
     </section>
   </main>
-
-  <footer class="site-footer report-footer">
-    <div class="footer-bottom"><span>SKYSERVICES / FACILITY OPERATIONS</span><span class="footer-meta">B.U.D.D.Y. CORE <i></i> ONLINE</span></div>
-  </footer>
 </body>
 </html>
