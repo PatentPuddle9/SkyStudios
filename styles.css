@@ -135,3 +135,16 @@
     max-width:112px !important;
   }
 }
+
+/* The research division intentionally has no photo.
+   Its placeholder is a permanent visual fault, not a loading state. */
+.services > a.anomalous-row > .service-image.permanent-skeleton{
+  background:#deddd6 !important;
+}
+.services > a.anomalous-row > .service-image.permanent-skeleton > .image-skeleton{
+  opacity:1 !important;
+  pointer-events:none;
+}
+.services > a.anomalous-row > .service-image.permanent-skeleton > .image-skeleton:after{
+  animation:ui-skeleton-shimmer 1.35s ease-in-out infinite;
+}
