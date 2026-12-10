@@ -12,16 +12,22 @@
     window.setInterval(updateClock, 1000);
   }
 
-  // Image placeholders remain visible until each image has actually loaded.
+  // Keep the rectangular UI skeleton in place until the image is ready.
   document.querySelectorAll(".service-image img").forEach((img) => {
     const frame = img.closest(".service-image");
-    const markLoaded = () => frame.classList.add("is-loaded");
+    if (!frame) return;
+    const markLoaded = () => {
+      frame.classList.add("is-loaded");
+      frame.classList.remove("is-loading", "is-error");
+    };
     const markFailed = () => {
       frame.classList.add("is-error");
-      frame.classList.remove("is-loading");
+      frame.classList.remove("is-loading", "is-loaded");
     };
-    if (img.complete && img.naturalWidth > 0) markLoaded();
-    else {
+    if (img.complete) {
+      if (img.naturalWidth > 0) markLoaded();
+      else markFailed();
+    } else {
       img.addEventListener("load", markLoaded, { once: true });
       img.addEventListener("error", markFailed, { once: true });
     }
