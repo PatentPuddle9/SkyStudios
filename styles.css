@@ -70,3 +70,68 @@
   .service-image .image-skeleton:after{animation:none;transform:none;background:transparent}
   .service-image img,.service-image .image-skeleton{transition:none}
 }
+
+
+/* === Service image skeleton layout fix ===
+   Explicitly lock the image column so intrinsic image dimensions can never
+   turn the four service rows into full-width stacked banners. */
+.services > a.service-row{
+  display:grid !important;
+  grid-template-columns:minmax(0,220px) minmax(0,1fr) 30px !important;
+  align-items:center !important;
+  gap:28px !important;
+  min-height:190px !important;
+  width:100% !important;
+}
+.services > a.service-row > .service-image{
+  position:relative !important;
+  display:block !important;
+  width:220px !important;
+  height:142px !important;
+  min-width:0 !important;
+  max-width:220px !important;
+  flex:none !important;
+  overflow:hidden !important;
+  isolation:isolate !important;
+  background:#deddd6 !important;
+  filter:none !important;
+}
+.services > a.service-row > .service-image > .image-skeleton{
+  position:absolute !important;
+  inset:0 !important;
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  z-index:1 !important;
+}
+.services > a.service-row > .service-image > img{
+  position:absolute !important;
+  inset:0 !important;
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  max-width:none !important;
+  object-fit:cover !important;
+  z-index:2 !important;
+}
+.services > a.service-row > .service-copy{
+  display:block !important;
+  min-width:0 !important;
+  width:auto !important;
+}
+.services > a.service-row > .service-arrow{
+  display:block !important;
+  justify-self:center !important;
+}
+@media(max-width:700px){
+  .services > a.service-row{
+    grid-template-columns:112px minmax(0,1fr) 18px !important;
+    gap:15px !important;
+    min-height:150px !important;
+  }
+  .services > a.service-row > .service-image{
+    width:112px !important;
+    height:112px !important;
+    max-width:112px !important;
+  }
+}
