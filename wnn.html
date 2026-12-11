@@ -20,7 +20,7 @@
     .wnn-live-dot{width:7px;height:7px;border-radius:50%;background:var(--wnn-red);display:inline-block;box-shadow:0 0 0 3px color-mix(in srgb,var(--wnn-red) 13%,transparent);margin-right:5px}
     .wnn-brand-row{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0;border-bottom:4px solid var(--wnn-black)}
     .wnn-brand-lockup{display:flex;align-items:center;gap:2px;min-width:0;padding:0!important;margin:0!important;line-height:0}
-    .wnn-globe-icon{display:block!important;width:175px!important;height:175px!important;max-width:175px!important;max-height:175px!important;flex:none!important;object-fit:contain;padding:0!important;margin:0!important;border:0!important}
+    .wnn-globe-icon{display:block!important;width:125px!important;height:125px!important;max-width:125px!important;max-height:125px!important;flex:none!important;object-fit:contain;padding:0!important;margin:0!important;border:0!important}
     .wnn-brand{display:block;color:var(--wnn-red);font:900 clamp(47px,7vw,75px)/.76 Arial,Helvetica,sans-serif;letter-spacing:-.105em}
     .wnn-brand small{display:block;margin:12px 0 0 3px;font:700 9px Arial,sans-serif;letter-spacing:.24em;color:var(--wnn-black)}
     .wnn-brand-meta{text-align:right;display:flex;flex-direction:column;gap:5px}
@@ -82,41 +82,13 @@
     .wnn-related-item b{display:block;margin-top:8px;font:700 16px/1.3 Georgia,serif;color:var(--ink)}
     .wnn-related-item p{margin:7px 0 0;font:11px/1.6 Arial,sans-serif;color:var(--wnn-gray)}
     .wnn-footer{border-top:4px solid var(--wnn-black);padding:18px 0 32px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font:9px var(--mono);letter-spacing:.07em;color:var(--wnn-gray)}
-    .wnn-page{--wnn-ad-bg:#e9eee9;--wnn-ad-ink:#26352e;--wnn-ad-muted:#66756b}
-    :root[data-theme="dark"] .wnn-page{--wnn-ad-bg:#25322c;--wnn-ad-ink:#e8eee8;--wnn-ad-muted:#a9b8ab}
-    @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .wnn-page{--wnn-ad-bg:#25322c;--wnn-ad-ink:#e8eee8;--wnn-ad-muted:#a9b8ab}}
-    .wnn-ad-unit{margin:22px 0 28px;color:var(--wnn-ad-ink)}
-    .wnn-ad-label{display:block;text-align:center;margin:0 0 6px;font:8px var(--mono);letter-spacing:.15em;color:var(--wnn-gray)}
-    .wnn-ad-creative{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr) 155px;align-items:center;gap:22px;min-height:116px;padding:14px 20px;background:var(--wnn-ad-bg);border:1px solid var(--wnn-rule);overflow:hidden}
-    .wnn-ad-creative:after{content:"";position:absolute;width:190px;height:190px;right:100px;top:-105px;border:1px solid color-mix(in srgb,var(--wnn-ad-ink) 12%,transparent);border-radius:50%;pointer-events:none}
-    .wnn-ad-brand{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;min-height:82px;border-right:1px solid color-mix(in srgb,var(--wnn-ad-ink) 18%,transparent);font:800 11px Arial,sans-serif;letter-spacing:.12em}
-    .wnn-ad-mark{display:grid;place-items:center;width:39px;height:39px;border:1px solid currentColor;border-radius:50%;font:700 19px Georgia,serif}
-    .wnn-ad-brand small{font:8px var(--mono);letter-spacing:.13em}
-    .wnn-ad-message{position:relative;z-index:1}
-    .wnn-ad-message>span{display:block;margin-bottom:5px;font:8px var(--mono);letter-spacing:.12em;color:var(--wnn-ad-muted)}
-    .wnn-ad-message strong{display:block;font:700 22px/1.12 Georgia,serif;letter-spacing:-.3px;color:var(--wnn-ad-ink)}
-    .wnn-ad-message p{margin:6px 0 0;font:11px/1.5 Arial,sans-serif;color:var(--wnn-ad-muted)}
-    .wnn-ad-action{position:relative;z-index:1;justify-self:end;padding:10px 12px;border:1px solid var(--wnn-ad-ink);font:800 8px Arial,sans-serif;letter-spacing:.1em;white-space:nowrap;color:var(--wnn-ad-ink)}
-    .wnn-ad-inline .wnn-ad-creative{grid-template-columns:90px minmax(0,1fr) 110px;min-height:105px;padding:12px 15px;gap:16px}
-    .wnn-ad-inline .wnn-ad-brand{min-height:72px}
-    .wnn-ad-inline .wnn-ad-mark{width:34px;height:34px;font-size:17px}
-    .wnn-ad-inline .wnn-ad-message strong{font-size:19px}
-    .wnn-ad-inline .wnn-ad-action{padding:9px 8px;font-size:7px}
-    .wnn-ad-sidebar{margin:18px 0 17px}
-    .wnn-ad-sidebar .wnn-ad-creative{display:block;min-height:0;padding:16px;background:var(--wnn-ad-bg)}
-    .wnn-ad-sidebar .wnn-ad-brand{flex-direction:row;justify-content:flex-start;min-height:0;padding:0 0 12px;border-right:0;border-bottom:1px solid color-mix(in srgb,var(--wnn-ad-ink) 18%,transparent)}
-    .wnn-ad-sidebar .wnn-ad-mark{width:30px;height:30px;font-size:15px}
-    .wnn-ad-sidebar .wnn-ad-message{padding:12px 0 13px}
-    .wnn-ad-sidebar .wnn-ad-message strong{font-size:20px}
-    .wnn-ad-sidebar .wnn-ad-action{display:inline-block;padding:9px 10px}
-    .wnn-ad-sidebar .wnn-ad-label{text-align:left}
 
     .wnn-footer strong{color:var(--wnn-red)}
     @media(max-width:820px){.wnn-content-grid{grid-template-columns:minmax(0,1fr) 245px;gap:28px}.wnn-article{font-size:16px}}
     @media(max-width:680px){
       .wnn-shell,.wnn-main{width:calc(100% - 34px)}
       .wnn-topline{font-size:8px}.wnn-topline-right{display:none}
-      .wnn-brand-row{padding:0;align-items:flex-end}.wnn-brand-lockup{gap:2px}.wnn-globe-icon{width:clamp(110px,32vw,155px)!important;height:clamp(110px,32vw,155px)!important;max-width:clamp(110px,32vw,155px)!important;max-height:clamp(110px,32vw,155px)!important}.wnn-brand{font-size:58px}.wnn-brand small{font-size:8px}.wnn-brand-meta strong{font-size:9px}.wnn-brand-meta span{font-size:8px}
+      .wnn-brand-row{padding:0;align-items:flex-end}.wnn-brand-lockup{gap:2px}.wnn-globe-icon{width:100px!important;height:100px!important;max-width:100px!important;max-height:100px!important}.wnn-brand{font-size:58px}.wnn-brand small{font-size:8px}.wnn-brand-meta strong{font-size:9px}.wnn-brand-meta span{font-size:8px}
       .wnn-nav{min-height:42px;overflow:auto;justify-content:flex-start}.wnn-nav-links{gap:19px;white-space:nowrap}.wnn-nav-tag{display:none}
       .wnn-breaking{margin-top:12px;min-height:34px}.wnn-breaking strong{padding:0 10px;font-size:8px}.wnn-breaking span{font-size:10px;padding:6px 9px}
       .wnn-main{margin-top:25px}.wnn-headline{font-size:clamp(37px,10vw,51px);letter-spacing:-1.4px}.wnn-deck{font-size:17px}
@@ -125,15 +97,6 @@
       .wnn-content-grid{grid-template-columns:1fr;gap:26px}.wnn-sidebar{position:static;display:grid;grid-template-columns:1fr 1fr;gap:12px}.wnn-side-card{margin:0}.wnn-disclaimer{grid-column:1/-1}
       .wnn-article h2{font-size:24px}.wnn-related{margin-top:36px}
       .wnn-footer{font-size:8px}
-      .wnn-ad-unit{margin:18px 0 22px}
-      .wnn-ad-creative,.wnn-ad-inline .wnn-ad-creative{grid-template-columns:64px minmax(0,1fr);gap:12px;padding:12px;min-height:0}
-      .wnn-ad-brand,.wnn-ad-inline .wnn-ad-brand{min-height:64px}
-      .wnn-ad-mark{width:31px;height:31px;font-size:16px}
-      .wnn-ad-message strong,.wnn-ad-inline .wnn-ad-message strong{font-size:17px}
-      .wnn-ad-message p{font-size:10px}
-      .wnn-ad-action,.wnn-ad-inline .wnn-ad-action{grid-column:2;justify-self:start;padding:8px 9px;font-size:7px}
-      .wnn-ad-sidebar{grid-column:1/-1}
-      .wnn-ad-sidebar .wnn-ad-creative{padding:14px}
 
     }
     @media(max-width:420px){.wnn-brand-meta{max-width:115px}.wnn-brand-meta strong{line-height:1.4}.wnn-sidebar{grid-template-columns:1fr}.wnn-disclaimer{grid-column:auto}.wnn-related-row{grid-template-columns:1fr}.wnn-article{font-size:15px}}
@@ -170,15 +133,6 @@
       <span class="wnn-updated">DEVELOPING&nbsp; / &nbsp;UPDATED AS INFORMATION EMERGES</span>
     </div>
 
-    <div class="wnn-ad-unit wnn-ad-leaderboard" role="complementary" aria-label="Advertisement">
-      <span class="wnn-ad-label">ADVERTISEMENT</span>
-      <div class="wnn-ad-creative">
-        <div class="wnn-ad-brand"><span class="wnn-ad-mark">N</span><small>NORTHSTAR TRAVEL</small></div>
-        <div class="wnn-ad-message"><span>SPONSORED · TRAVEL</span><strong>Make room for somewhere new.</strong><p>Find a change of scenery with stays picked for the way you travel.</p></div>
-        <div class="wnn-ad-action">DISCOVER MORE&nbsp; ↗</div>
-      </div>
-    </div>
-
     <figure style="margin:0">
       <div class="wnn-hero" role="img" aria-label="Editorial illustration of a secured corporate facility at night, with emergency lights reflected across the foreground">
         <div class="wnn-scene-sky"></div><div class="wnn-scene-glow"></div><div class="wnn-scene-glow right"></div><div class="wnn-building"></div><div class="wnn-foreground"></div><div class="wnn-hero-label">WNN VISUAL DESK&nbsp; / &nbsp;ILLUSTRATION</div><div class="wnn-scene-bar"></div>
@@ -199,15 +153,6 @@
             <li>The explosive capability associated with staff neural implants has reportedly been disabled.</li>
             <li>The director is expected to be transferred to a high-security prison.</li>
           </ul>
-        </div>
-
-        <div class="wnn-ad-unit wnn-ad-inline" role="complementary" aria-label="Advertisement">
-          <span class="wnn-ad-label">ADVERTISEMENT</span>
-          <div class="wnn-ad-creative">
-            <div class="wnn-ad-brand"><span class="wnn-ad-mark">M</span><small>MIRROR MOBILE</small></div>
-            <div class="wnn-ad-message"><span>SPONSORED · CONNECTIVITY</span><strong>Signal that keeps up with you.</strong><p>Clear calls and dependable coverage, wherever the day takes you.</p></div>
-            <div class="wnn-ad-action">VIEW PLANS&nbsp; ↗</div>
-          </div>
         </div>
 
         <h2>Employees face questions about the implant system</h2>
@@ -241,14 +186,6 @@
           <h2>What remains unclear</h2>
           <p>Details of the investigation, any formal charges, the long-term status of the facility and what support will be offered to employees have not yet been confirmed.</p>
         </section>
-        <div class="wnn-ad-unit wnn-ad-sidebar" role="complementary" aria-label="Advertisement">
-          <span class="wnn-ad-label">ADVERTISEMENT</span>
-          <div class="wnn-ad-creative">
-            <div class="wnn-ad-brand"><span class="wnn-ad-mark">B</span><small>BRIAR &amp; CO. COFFEE</small></div>
-            <div class="wnn-ad-message"><span>SPONSORED · LIFESTYLE</span><strong>A quieter moment in a busy day.</strong><p>Thoughtfully roasted coffee for wherever you find a little time.</p></div>
-            <div class="wnn-ad-action">FIND YOUR BLEND&nbsp; ↗</div>
-          </div>
-        </div>
         <div class="wnn-disclaimer">WNN will continue updating this report as further details about the operation and its aftermath become available.</div>
       </aside>
     </div>
