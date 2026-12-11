@@ -43,18 +43,7 @@
     .wnn-byline strong{color:var(--ink)}
     .wnn-byline .wnn-author-mark{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--wnn-red);color:#fff;font:800 9px Arial,sans-serif;margin-right:7px;vertical-align:middle}
     .wnn-byline .wnn-updated{margin-left:auto;font:9px var(--mono);letter-spacing:.05em}
-    .wnn-hero{height:clamp(255px,38vw,440px);margin:22px 0 8px;position:relative;overflow:hidden;background:#29312f;border:1px solid #4b5550;isolation:isolate}
-    .wnn-scene-sky{position:absolute;inset:0;background:linear-gradient(180deg,#697775 0%,#303b39 66%,#1d2523 100%)}
-    .wnn-scene-glow{position:absolute;width:44%;height:64%;left:4%;bottom:-24%;background:radial-gradient(ellipse,rgba(190,35,45,.54),transparent 68%);filter:blur(12px)}
-    .wnn-scene-glow.right{left:auto;right:1%;background:radial-gradient(ellipse,rgba(56,116,151,.48),transparent 68%)}
-    .wnn-building{position:absolute;left:17%;right:15%;bottom:0;height:73%;background:linear-gradient(90deg,#171e1d,#343c38 52%,#1c2422);clip-path:polygon(5% 13%,95% 13%,100% 100%,0 100%)}
-    .wnn-building:before{content:"";position:absolute;inset:14% 8% 0;background:repeating-linear-gradient(90deg,transparent 0 11%,rgba(210,218,207,.21) 11.3% 11.8%,transparent 12.1% 23%),repeating-linear-gradient(0deg,transparent 0 18%,rgba(210,218,207,.18) 18.4% 19%,transparent 19.4% 37%)}
-    .wnn-building:after{content:"SKYSERVICES";position:absolute;top:3%;left:0;right:0;text-align:center;color:rgba(237,239,227,.38);font:700 clamp(12px,2.1vw,22px) Arial,sans-serif;letter-spacing:.24em}
-    .wnn-foreground{position:absolute;inset:auto 0 0;height:23%;background:linear-gradient(0deg,rgba(8,11,10,.78),transparent)}
-    .wnn-scene-bar{position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,#9e2028 0 34%,#e0d5be 34% 66%,#315f79 66%);opacity:.9}
-    .wnn-hero-label{position:absolute;left:20px;top:18px;padding:7px 9px;background:rgba(12,16,15,.72);color:#fff;font:9px var(--mono);letter-spacing:.1em}
-    .wnn-hero-caption{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font:9px Arial,sans-serif;color:var(--wnn-gray);margin:0 0 29px}
-    .wnn-content-grid{display:grid;grid-template-columns:minmax(0,700px) minmax(230px,280px);gap:54px;align-items:start}
+    .wnn-content-grid{display:grid;grid-template-columns:minmax(0,700px) minmax(230px,280px);gap:54px;align-items:start;margin-top:28px}
     .wnn-article{font:17px/1.83 Georgia,"Times New Roman",serif;color:var(--body);min-width:0}
     .wnn-article p{margin:0 0 22px}
     .wnn-article .wnn-lead:first-letter{float:left;font:700 60px/.78 Georgia,serif;padding:8px 10px 0 0;color:var(--wnn-red)}
@@ -93,7 +82,7 @@
       .wnn-breaking{margin-top:12px;min-height:34px}.wnn-breaking strong{padding:0 10px;font-size:8px}.wnn-breaking span{font-size:10px;padding:6px 9px}
       .wnn-main{margin-top:25px}.wnn-headline{font-size:clamp(37px,10vw,51px);letter-spacing:-1.4px}.wnn-deck{font-size:17px}
       .wnn-byline{gap:9px 14px}.wnn-byline .wnn-updated{width:100%;margin-left:0}
-      .wnn-hero{height:245px}.wnn-building{left:7%;right:7%;height:67%}.wnn-hero-label{top:11px;left:11px}
+      
       .wnn-content-grid{grid-template-columns:1fr;gap:26px}.wnn-sidebar{position:static;display:grid;grid-template-columns:1fr 1fr;gap:12px}.wnn-side-card{margin:0}.wnn-disclaimer{grid-column:1/-1}
       .wnn-article h2{font-size:24px}.wnn-related{margin-top:36px}
       .wnn-footer{font-size:8px}
@@ -132,13 +121,6 @@
       <span>SkyServices facility</span>
       <span class="wnn-updated">DEVELOPING&nbsp; / &nbsp;UPDATED AS INFORMATION EMERGES</span>
     </div>
-
-    <figure style="margin:0">
-      <div class="wnn-hero" role="img" aria-label="Editorial illustration of a secured corporate facility at night, with emergency lights reflected across the foreground">
-        <div class="wnn-scene-sky"></div><div class="wnn-scene-glow"></div><div class="wnn-scene-glow right"></div><div class="wnn-building"></div><div class="wnn-foreground"></div><div class="wnn-hero-label">WNN VISUAL DESK&nbsp; / &nbsp;ILLUSTRATION</div><div class="wnn-scene-bar"></div>
-      </div>
-      <figcaption class="wnn-hero-caption"><span>An editorial illustration of a secured facility following the operation.</span><span>VISUAL: WNN GRAPHICS DESK</span></figcaption>
-    </figure>
 
     <div class="wnn-content-grid">
       <article class="wnn-article" id="world-report">
